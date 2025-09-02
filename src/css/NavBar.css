@@ -1,0 +1,138 @@
+/* NavBar mejorado con Bootstrap */
+.custom-navbar {
+  background: linear-gradient(135deg, rgba(212, 0, 212, 0.95), rgba(180, 0, 180, 0.9));
+  padding: 0.75rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-bottom: 3px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Centrar el NavBar */
+.custom-navbar .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 70px;
+  padding: 0 2rem;
+}
+
+/* Logo */
+.logo-nav {
+  width: 70px;
+  height: 70px;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.logo-nav:hover {
+  transform: scale(1.05);
+}
+
+/* Enlaces de navegación */
+.custom-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.95) !important;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.75rem 1.5rem !important;
+  margin: 0 0.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.custom-navbar .nav-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.custom-navbar .nav-link:hover::before {
+  left: 100%;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Carrito */
+.custom-navbar .navbar-nav:last-child {
+  margin-left: 2rem;
+}
+
+/* Estilos para el carrito */
+.cart-widget {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cart-widget:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cart-badge {
+  background: linear-gradient(135deg, #dc3545, #c82333);
+  color: white;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Solución simple para alineación */
+.custom-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.custom-navbar .navbar-nav {
+  display: flex;
+  align-items: center;
+}
+
+/* Alineación adicional para elementos específicos */
+.custom-navbar .navbar-brand,
+.custom-navbar .navbar-nav:first-of-type,
+.custom-navbar .navbar-nav:last-of-type {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .custom-navbar .navbar-nav {
+    margin: 0.5rem 0;
+  }
+  
+  .custom-navbar .nav-link {
+    padding: 0.5rem 1rem !important;
+    margin: 0.25rem;
+  }
+}
